@@ -4,7 +4,7 @@
 
 <img alt="Tomás Munévar Escalante" src="https://readme-typing-svg.demolab.com?font=Playfair+Display&weight=700&size=44&duration=2800&pause=1000&color=E85D25&center=true&vCenter=true&repeat=false&width=880&height=70&lines=Tom%C3%A1s+Mun%C3%A9var+Escalante" />
 
-### Full Stack Developer · TypeScript · Plataformas con IA
+### Forward Deployed Engineer · Agentes de IA · Full stack
 
 <sub>Bogotá, Colombia · Abierto a proyectos y colaboraciones</sub>
 
@@ -29,9 +29,9 @@
 
 ### — I. &nbsp;Quién soy
 
-Desarrollador full stack con **más de 2 años de experiencia profesional**, especializado en
-**TypeScript** de punta a punta: Next.js y React en el frente, NestJS y Node en el fondo,
-PostgreSQL debajo.
+Forward deployed engineer con **más de 4 años construyendo software**. Trabajo directo con el
+cliente: encuentro el problema real, construyo la solución con IA y la dejo funcionando en
+producción. **TypeScript** (Next.js, React, NestJS) y **Python** (Flask), con PostgreSQL debajo.
 
 Lo que más me mueve es la frontera entre **producto e inteligencia artificial**: llevar un LLM
 desde el prototipo hasta algo que aguanta usuarios reales, con costos, latencia, permisos y
@@ -47,8 +47,9 @@ También me tomo el diseño en serio: si una interfaz se siente genérica, todav
 
 | Proyecto | De qué se trata |
 |:--|:--|
-| **Plataformas educativas** | Herramientas para colegios: recolección y validación de datos, encuestas y paneles de administración. |
-| **Zakumi** | Mi estudio propio, AI-first: agentes de inteligencia artificial y software a medida para equipos pequeños. |
+| **Zakumi** | Mi estudio de software: agentes de IA por WhatsApp, sitios web y CRM, desde la primera llamada con el cliente hasta producción. |
+| **Zak** | Nuestro propio agente en Python con Claude: versiones del prompt, paso a humano y más de 250 pruebas automáticas. |
+| **Detallazo** | Producto propio: regalos web con cartas escritas por IA y pago en línea. |
 | **BabyHQ** | Producto propio: seguimiento de bebés donde toda la interacción ocurre conversando con una IA. |
 
 ---
@@ -63,7 +64,7 @@ También me tomo el diseño en serio: si una interfaz se siente genérica, todav
 
 **Backend y datos**
 
-<img alt="NestJS, Node.js, Express, PostgreSQL, MongoDB, Prisma, GraphQL, Redis" src="https://skillicons.dev/icons?i=nestjs,nodejs,express,postgres,mongodb,prisma,graphql,redis&theme=dark" />
+<img alt="Python, Flask, NestJS, Node.js, Express, PostgreSQL, MongoDB, Prisma, GraphQL, Redis" src="https://skillicons.dev/icons?i=python,flask,nestjs,nodejs,express,postgres,mongodb,prisma,graphql,redis&theme=dark" />
 
 **Infraestructura y herramientas**
 
@@ -91,6 +92,8 @@ También me tomo el diseño en serio: si una interfaz se siente genérica, todav
 
 | Cuándo | Dónde | Qué hice |
 |:--|:--|:--|
+| 2026 — hoy | **Zakumi Estudio** · Fundador | Agentes de IA, sitios web y CRM, construidos directo con cada cliente. |
+| 2026 | **ConsiliumBots · Tether Education** · Full Stack e IA | Agentes de voz que validan datos por teléfono y un constructor de encuestas usado en un estudio de Yale. |
 | 2025 — 2026 | **Nebula Medical** · Full Stack Dev / Product Manager | Construí **Scribe**, plataforma de documentación clínica con IA: multi-LLM con LangChain, transcripción con Deepgram, pagos por gRPC, Azure, FHIR y trabajos en segundo plano. |
 | 2025 | **Crowdi** · Frontend | Interfaces de una fintech con React, TypeScript y Tailwind. |
 | 2025 | **Gestocker** · Backend | API en NestJS: autenticación JWT/OAuth2, cobros con Stripe, documentación con Swagger. |
