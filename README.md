@@ -98,7 +98,7 @@ I also take design seriously: if an interface feels generic, it isn't finished y
 | 2025 | **Crowdi** · Frontend | Fintech interfaces with React, TypeScript, and Tailwind. |
 | 2025 | **Gestocker** · Backend | NestJS API: JWT/OAuth2 authentication, Stripe billing, Swagger docs. |
 | 2025 | **Soy Henry** · Teacher Assistant | Mentored bootcamp students through their first steps in web development. |
-| 2023 — 2024 | **MindMarks** · Frontend | Financial blog for **Davivienda**. |
+| 2022 — 2024 | **MindMarks** · Frontend | Financial blog for **Davivienda**. |
 
 <details>
 <summary><b>Education and other details</b></summary>
