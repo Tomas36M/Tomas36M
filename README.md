@@ -48,7 +48,7 @@ I also take design seriously: if an interface feels generic, it isn't finished y
 | Project | What it is |
 |:--|:--|
 | **Vantia Seguros** | WhatsApp AI agent for an insurance broker: quote data, claims across 13 insurance lines and Google Meet booking, with human handoff. |
-| **Zakumi · Zak** | Personal project: a WhatsApp agent in Python and Claude, with prompt versioning, human handoff and 250+ automated tests. |
+| **Zakumi · Zak** | Zakumi Estudio's WhatsApp agent, which I built in Python and Claude, with prompt versioning, human handoff and 250+ automated tests. |
 | **Detallazo** | My own product: web gifts with AI-written letters and online payment. |
 | **BabyHQ** | My own product: baby tracking where every interaction happens by chatting with an AI. |
 
@@ -92,7 +92,7 @@ I also take design seriously: if an interface feels generic, it isn't finished y
 
 | When | Where | What I did |
 |:--|:--|:--|
-| 2026 — now | **Independent** · Forward Deployed Engineer | Directly with each client: an AI agent for Vantia Seguros; websites and CRM automations for Latino Business Accelerator, Armoniza tu Riqueza and Colvag Security. |
+| 2026 — now | **Zakumi Estudio** (freelance) · Forward Deployed Engineer | Directly with each client: an AI agent for Vantia Seguros; websites and CRM automations for Latino Business Accelerator, Armoniza tu Riqueza and Colvag Security. |
 | 2026 | **ConsiliumBots · Tether Education** · Full Stack & AI | Voice agents that validate data by phone, and a survey builder used in a Yale study. |
 | 2025 — 2026 | **Nebula Medical** · Full Stack Dev / Product Manager | Built **Scribe**, an AI clinical documentation platform: multi-LLM through LangChain, transcription with Deepgram, a gRPC payment gateway, Azure, FHIR, and background jobs. |
 | 2025 | **Crowdi** · Frontend | Fintech interfaces with React, TypeScript, and Tailwind. |
