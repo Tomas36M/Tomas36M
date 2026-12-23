@@ -4,7 +4,7 @@
 
 <img alt="Tomás Munévar Escalante" src="https://readme-typing-svg.demolab.com?font=Playfair+Display&weight=700&size=44&duration=2800&pause=1000&color=E85D25&center=true&vCenter=true&repeat=false&width=880&height=70&lines=Tom%C3%A1s+Mun%C3%A9var+Escalante" />
 
-### Full Stack Developer · TypeScript · AI-powered platforms
+### Forward Deployed Engineer · AI agents · Full stack
 
 <sub>Bogotá, Colombia · Open to projects and collaborations</sub>
 
@@ -29,8 +29,9 @@
 
 ### — I. &nbsp;Who I am
 
-Full stack developer with **3+ years of professional experience**, specialized in **TypeScript**
-end to end: Next.js and React on the front, NestJS and Node on the back, PostgreSQL underneath.
+Forward deployed engineer with **4+ years building software**. I work directly with customers: find
+the real problem, build the AI solution and keep it running in production. **TypeScript** (Next.js,
+React, NestJS) and **Python** (Flask), with PostgreSQL underneath.
 
 What drives me is the line between **product and AI**: taking an LLM from prototype to
 something that holds up with real users — cost, latency, permissions and edge cases actually
@@ -46,8 +47,9 @@ I also take design seriously: if an interface feels generic, it isn't finished y
 
 | Project | What it is |
 |:--|:--|
-| **Education platforms** | Tooling for schools: data collection and validation, surveys, and admin dashboards. |
-| **Zakumi** | My own AI-first studio: AI agents and custom software for small teams. |
+| **Zakumi** | My software studio: WhatsApp AI agents, websites and CRM, from the first customer call to production. |
+| **Zak** | Our own agent in Python and Claude: prompt versioning, human handoff and 250+ automated tests. |
+| **Detallazo** | My own product: web gifts with AI-written letters and online payment. |
 | **BabyHQ** | My own product: baby tracking where every interaction happens by chatting with an AI. |
 
 ---
@@ -62,7 +64,7 @@ I also take design seriously: if an interface feels generic, it isn't finished y
 
 **Backend and data**
 
-<img alt="NestJS, Node.js, Express, PostgreSQL, MongoDB, Prisma, GraphQL, Redis" src="https://skillicons.dev/icons?i=nestjs,nodejs,express,postgres,mongodb,prisma,graphql,redis&theme=dark" />
+<img alt="Python, Flask, NestJS, Node.js, Express, PostgreSQL, MongoDB, Prisma, GraphQL, Redis" src="https://skillicons.dev/icons?i=python,flask,nestjs,nodejs,express,postgres,mongodb,prisma,graphql,redis&theme=dark" />
 
 **Infrastructure and tooling**
 
@@ -90,11 +92,13 @@ I also take design seriously: if an interface feels generic, it isn't finished y
 
 | When | Where | What I did |
 |:--|:--|:--|
+| 2026 — now | **Zakumi Estudio** · Founder | AI agents, websites and CRM built directly with each client. |
+| 2026 | **ConsiliumBots · Tether Education** · Full Stack & AI | Voice agents that validate data by phone, and a survey builder used in a Yale study. |
 | 2025 — 2026 | **Nebula Medical** · Full Stack Dev / Product Manager | Built **Scribe**, an AI clinical documentation platform: multi-LLM through LangChain, transcription with Deepgram, a gRPC payment gateway, Azure, FHIR, and background jobs. |
 | 2025 | **Crowdi** · Frontend | Fintech interfaces with React, TypeScript, and Tailwind. |
 | 2025 | **Gestocker** · Backend | NestJS API: JWT/OAuth2 authentication, Stripe billing, Swagger docs. |
 | 2025 | **Soy Henry** · Teacher Assistant | Mentored bootcamp students through their first steps in web development. |
-| 2023 — 2024 | **MindMarks** · Frontend | Financial blog for **Davivienda**. |
+| 2022 — 2024 | **MindMarks** · Frontend | Financial blog for **Davivienda**. |
 
 <details>
 <summary><b>Education and other details</b></summary>
