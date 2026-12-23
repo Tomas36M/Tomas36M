@@ -47,8 +47,8 @@ También me tomo el diseño en serio: si una interfaz se siente genérica, todav
 
 | Proyecto | De qué se trata |
 |:--|:--|
-| **Zakumi** | Mi estudio de software: agentes de IA por WhatsApp, sitios web y CRM, desde la primera llamada con el cliente hasta producción. |
-| **Zak** | Nuestro propio agente en Python con Claude: versiones del prompt, paso a humano y más de 250 pruebas automáticas. |
+| **Vantia Seguros** | Agente de IA por WhatsApp para una corredora de seguros: datos para cotizar, siniestros en 13 ramos y citas en Google Meet, con paso a humano. |
+| **Zakumi · Zak** | Proyecto propio: agente de WhatsApp en Python con Claude, versiones del prompt, paso a humano y más de 250 pruebas automáticas. |
 | **Detallazo** | Producto propio: regalos web con cartas escritas por IA y pago en línea. |
 | **BabyHQ** | Producto propio: seguimiento de bebés donde toda la interacción ocurre conversando con una IA. |
 
@@ -92,7 +92,7 @@ También me tomo el diseño en serio: si una interfaz se siente genérica, todav
 
 | Cuándo | Dónde | Qué hice |
 |:--|:--|:--|
-| 2026 — hoy | **Zakumi Estudio** · Fundador | Agentes de IA, sitios web y CRM, construidos directo con cada cliente. |
+| 2026 — hoy | **Independiente** · Forward Deployed Engineer | Directo con cada cliente: agente de IA para Vantia Seguros; sitios web y automatizaciones de CRM para Latino Business Accelerator, Armoniza tu Riqueza y Colvag Security. |
 | 2026 | **ConsiliumBots · Tether Education** · Full Stack e IA | Agentes de voz que validan datos por teléfono y un constructor de encuestas usado en un estudio de Yale. |
 | 2025 — 2026 | **Nebula Medical** · Full Stack Dev / Product Manager | Construí **Scribe**, plataforma de documentación clínica con IA: multi-LLM con LangChain, transcripción con Deepgram, pagos por gRPC, Azure, FHIR y trabajos en segundo plano. |
 | 2025 | **Crowdi** · Frontend | Interfaces de una fintech con React, TypeScript y Tailwind. |
