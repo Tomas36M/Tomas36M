@@ -48,7 +48,7 @@ También me tomo el diseño en serio: si una interfaz se siente genérica, todav
 | Proyecto | De qué se trata |
 |:--|:--|
 | **Vantia Seguros** | Agente de IA por WhatsApp para una corredora de seguros: datos para cotizar, siniestros en 13 ramos y citas en Google Meet, con paso a humano. |
-| **Zakumi · Zak** | El agente de WhatsApp de Zakumi Estudio, que construí en Python con Claude, versiones del prompt, paso a humano y más de 250 pruebas automáticas. |
+| **Zakumi · Zak** | El agente de WhatsApp de Zakumi Estudio, que construí en Python con Claude: versiones del prompt, paso a humano y más de 250 pruebas automáticas. |
 | **Detallazo** | Producto propio: regalos web con cartas escritas por IA y pago en línea. |
 | **BabyHQ** | Producto propio: seguimiento de bebés donde toda la interacción ocurre conversando con una IA. |
 
